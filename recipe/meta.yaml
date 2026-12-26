@@ -3,7 +3,7 @@
 
 package:
   name: r-smoothwin
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4322e1a416f38f9bee55a661217af967d01578eed814d4a92630f104736bf502
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
